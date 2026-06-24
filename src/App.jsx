@@ -68,7 +68,7 @@ function App() {
       <main className="max-w-5xl mx-auto px-6 pt-36 md:pt-32 pb-20 overflow-hidden">
         {/* Hero Section - Centered on mobile */}
         <section className="min-h-[80vh] flex flex-col justify-center items-center md:items-start text-center md:text-left mt-8 md:mt-0">
-          <p className="hero-text font-mono text-neon-cyan mb-4">Hello, World! Je suis</p>
+          <p className="hero-text font-mono text-neon-cyan mb-4">Disponible pour un partenariat</p>
           <h1 className="hero-text text-4xl sm:text-5xl md:text-7xl font-bold text-white mb-4 tracking-tight">
             <span className="glitch-text" data-text="Jean Dupont">Jean Dupont</span>
           </h1>
